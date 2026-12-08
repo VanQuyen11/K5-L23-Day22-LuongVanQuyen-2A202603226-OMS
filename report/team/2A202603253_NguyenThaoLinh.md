@@ -1,7 +1,6 @@
 # Báo cáo cá nhân — Nguyễn Thảo Linh
 
-MSSV: **2A202603253**. Ca: **class-b**. Tài khoản: **lbx_annotator3**. [Job 81](http://100.104.206.55:8080/tasks/68/jobs/81) thuộc task 68, organization `day22-oms-team`.
-
+MSSV: **2A202603253**.
 ## Phần việc phụ trách
 
 Tôi phụ trách OMS trên năm ảnh `d22_wb11.jpg`–`d22_wb15.jpg` và các skeleton thuộc phạm vi pose trong năm ảnh đó. Phần việc của tôi gồm kiểm số đối tượng, lớp, ghế, thuộc tính người, box và trạng thái keypoint. Bản cuối của phần này có **11 box** (7 person, 2 child_seat, 2 item) và **0 skeleton**.

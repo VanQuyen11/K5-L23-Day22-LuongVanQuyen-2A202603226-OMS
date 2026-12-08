@@ -1,6 +1,6 @@
 # Báo cáo cá nhân — Lương Văn Quyến
 
-MSSV: **2A202603226**. Ca: **class-b**. Tài khoản: **lbx_annotator1**. [Job 79](http://100.104.206.55:8080/tasks/68/jobs/79) thuộc task 68, organization `day22-oms-team`.
+MSSV: **2A202603226**
 
 ## Phần việc phụ trách
 

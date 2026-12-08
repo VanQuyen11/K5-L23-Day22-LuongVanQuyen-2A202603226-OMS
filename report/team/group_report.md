@@ -83,6 +83,14 @@ python -m pytest -q
 
 Normalize tạo dữ liệu chuẩn hóa để checker đọc; check tạo kết quả 3 ERROR/4 REVIEW ở before và 0 ERROR/8 REVIEW ở after; compare lưu đối chiếu trong `reports/compare`. Bốn XML không còn khối metadata. Verify-submission đạt kiểm tra cấu trúc hồ sơ; 33 kiểm thử đạt. Khi chạy pytest trên máy lab, TMP/TEMP được đặt về `E:/VIN/Labs/D22/oms-pack-8cef5f5f` để tránh lỗi quyền thư mục tạm mặc định.
 
+### Kiểm tra lại trên máy hiện tại — 08/12/2026
+
+Codex đã tạo môi trường `.venv`, cài dependency từ `requirements.txt` và chạy lại kiểm tra trên các XML hiện có. `verify-submission` đạt kiểm tra cấu trúc và schema bản cuối. Normalize dùng `qc/pack_manifest.jsonl` vì bản clone hiện tại chưa có `work/images.jsonl`. Kết quả before là 36 box, 11 skeleton, 3 ERROR và 4 REVIEW; after là 39 box, 9 skeleton, 0 ERROR và 8 REVIEW. Kết quả được tạo tại `reports/before`, `reports/after` và `reports/compare` trên máy, thuộc phạm vi Git ignore.
+
+Bộ kiểm thử chạy bằng `.\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider`: **33/33 test đạt**.
+
+Preflight đạt. Sau lần kiểm tra tự động, đã bổ sung đủ 20 JPEG bài làm từ `class-b-student.zip` do người dùng cung cấp; manifest trong ZIP khớp `qc/pack_manifest.jsonl`. Ảnh giữ cục bộ theo Git ignore. Kết quả tự động trên không thay thế bằng chứng gán tay độc lập và không xác nhận trạng thái CVAT hiện tại. Tám REVIEW của bản cuối vẫn được giữ nguyên.
+
 ### Bước 7 — Tái chạy công cụ tạo nhãn ban đầu
 
 Công cụ bonus là [auto_prelabel.py](../../src/auto_prelabel.py), được OpenCode hỗ trợ triển khai và Codex kiểm tra. Công cụ xuất JSON detection/COCO17, không tự quyết định seat, age, belt hay chuyển COCO17 sang ID theo phía ảnh. Cần bộ model và mã phụ thuộc tại `E:/VIN/seg`, Docker image `cvat.pytorch.sam3:latest` và GPU hỗ trợ CUDA; chúng không nằm trong fork public.
@@ -100,4 +108,4 @@ Detection đã chạy trên 20 ảnh; pose chạy trên tám ảnh theo manifest
 
 Hồ sơ có TEAM, bốn báo cáo cá nhân, báo cáo nhóm, bốn XML, manifest, phiếu QC và review log. JPEG, prelabel, checkpoint và thông tin đăng nhập được giữ ngoài phần commit. Bản nộp được đánh dấu bằng tag `day22-submission`; mỗi thành viên nộp cùng URL fork bằng tài khoản LMS cá nhân.
 
-Nhóm đề xuất Release theo nhãn đã xác nhận, chưa có kết quả chấm gold của Coach. Tám R_PENDING vẫn được giữ và giải thích trong review log. Nhóm xác nhận đã gán tay độc lập nhưng chưa cung cấp đường dẫn hai bản riêng để đối chiếu; báo cáo không coi before/after là bằng chứng hai lượt độc lập. Level hiện ghi L23 theo tên fork, cần đối chiếu với lớp trên LMS. Việc nộp LMS chưa được thực hiện trong phiên làm việc này.
+Nhóm đề xuất Release theo nhãn đã xác nhận, chưa có kết quả chấm gold của Coach. Tám R_PENDING vẫn được giữ và giải thích trong review log. Nhóm xác nhận đã gán tay độc lập nhưng chưa cung cấp đường dẫn hai bản riêng để đối chiếu; báo cáo không coi before/after là bằng chứng hai lượt độc lập.

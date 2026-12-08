@@ -1,6 +1,6 @@
 # Báo cáo cá nhân — Phạm Anh Tuấn
 
-MSSV: **2A202603232**. Ca: **class-b**. Tài khoản: **lbx_annotator4**. [Job 82](http://100.104.206.55:8080/tasks/68/jobs/82) thuộc task 68, organization `day22-oms-team`.
+MSSV: **2A202603232**.
 
 ## Phần việc phụ trách
 
@@ -63,4 +63,4 @@ Các bước kiểm tra đã chạy cho hồ sơ nhóm, theo thứ tự:
 5. `verify-submission` đạt kiểm tên ảnh, kích thước, cấu trúc XML, CSV và báo cáo theo MSSV.
 6. `pytest -q`: 33 bài kiểm thử đạt.
 
-Đề xuất của tôi là bàn giao bản đã xác nhận. Kết quả này không phải điểm chấm theo gold của Coach; bản nộp được đánh dấu bằng tag day22-submission; mỗi thành viên còn phải nộp URL fork trên LMS.
+Đề xuất của tôi là bàn giao bản đã xác nhận. Kết quả này không phải điểm chấm theo gold của Coach; bản nộp được đánh dấu bằng tag day22-submission.

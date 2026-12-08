@@ -1,7 +1,6 @@
 # Báo cáo cá nhân — Phạm Việt Hoàng
 
-MSSV: **2A202603254**. Ca: **class-b**. Tài khoản: **lbx_annotator2**. [Job 80](http://100.104.206.55:8080/tasks/68/jobs/80) thuộc task 68, organization `day22-oms-team`.
-
+MSSV: **2A202603254**.
 ## Phần việc phụ trách
 
 Tôi phụ trách OMS trên năm ảnh `d22_wb06.jpg`–`d22_wb10.jpg` và các skeleton thuộc phạm vi pose trong năm ảnh đó. Phần việc của tôi gồm kiểm số đối tượng, lớp, ghế, thuộc tính người, box và trạng thái keypoint. Bản cuối của phần này có **8 box** (3 person, 4 child_seat, 1 item) và **3 skeleton**.
