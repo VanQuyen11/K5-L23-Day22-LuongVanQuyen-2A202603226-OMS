@@ -1,0 +1,21 @@
+image,reviewer,status,evidence
+d22_wb01.jpg,Codex AI visual reviewer,reviewed_with_limits,Ảnh tối; giữ belt unknown; điểm tai trên tóc chuyển outside.
+d22_wb02.jpg,Codex AI visual reviewer,reviewed_with_limits,"Một người S5, ảnh tối; belt unknown."
+d22_wb03.jpg,Codex AI visual reviewer,reviewed_with_limits,Hai người S3/S5; mở rộng box trái theo cánh tay; cổ tay bị che chuyển outside.
+d22_wb04.jpg,Codex AI visual reviewer,reviewed_with_limits,Trẻ S3 và child_seat; can_review; ghế bị người che một phần.
+d22_wb05.jpg,Codex AI visual reviewer,reviewed_with_limits,Trẻ trong ghế sơ sinh; thanh ghế che đầu; giữ các mốc đầu occluded.
+d22_wb06.jpg,Codex AI visual reviewer,reviewed_with_limits,Ghế trẻ trống S3; không có person.
+d22_wb07.jpg,Codex AI visual reviewer,reviewed_with_limits,Ghế trẻ trống S3; không có person.
+d22_wb08.jpg,Codex AI visual reviewer,reviewed_with_limits,"Hai người S3/S5; child_seat S3 được thu gọn, loại tựa đầu xe."
+d22_wb09.jpg,Codex AI visual reviewer,reviewed_with_limits,"Người S5, ghế sơ sinh trống S3; điểm ngoài ảnh giữ outside."
+d22_wb10.jpg,Codex AI visual reviewer,reviewed_with_limits,"Hai túi S3/S5; vùng phải tối, đã kiểm bản tăng sáng từ lượt trước."
+d22_wb11.jpg,Codex AI visual reviewer,reviewed_with_limits,"Hai người, seat S3/S5; không dùng S1."
+d22_wb12.jpg,Codex AI visual reviewer,reviewed_with_limits,Người S3 và thùng carton S5.
+d22_wb13.jpg,Codex AI visual reviewer,needs_review,"Trẻ nằm ngược S3; pose chưa đạt. Chạy lại Sapiens xoay 180 độ chỉ 2 điểm score >=0.5, không thay dự đoán cũ bằng kết quả yếu."
+d22_wb14.jpg,Codex AI visual reviewer,reviewed_with_limits,Một người S3; không còn box người trùng.
+d22_wb15.jpg,Codex AI visual reviewer,reviewed_with_limits,Hai người và ghế trẻ S5; giữ thuộc tính mới được sửa trực tiếp trên CVAT trong lúc review.
+d22_wb16.jpg,Codex AI visual reviewer,reviewed_with_limits,Ba lô S3 và child_seat trống S5.
+d22_wb17.jpg,Codex AI visual reviewer,reviewed_with_limits,Trẻ S3 cùng ghế; ghế trống S5; ghế S3 occluded.
+d22_wb18.jpg,Codex AI visual reviewer,needs_review,"Người S3 và child_seat S3; box ghế phía phải đã bị xóa trực tiếp, giữ thay đổi và yêu cầu xác nhận vùng tối S5."
+d22_wb19.jpg,Codex AI visual reviewer,reviewed_with_limits,Người S5 và ba lô S3.
+d22_wb20.jpg,Codex AI visual reviewer,reviewed_with_limits,Trẻ S5; ghế S5 occluded; ghế trống S3 thu gọn để loại tựa đầu xe.

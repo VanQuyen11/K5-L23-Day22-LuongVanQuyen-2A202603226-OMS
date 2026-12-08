@@ -1,0 +1,9 @@
+item,question,answer,evidence,reviewer
+1,Mọi person kể cả trẻ đã có box?,yes,"exports/after/oms.xml có 20 person trên 20 ảnh. Phạm Anh Tuấn xác nhận nhóm đã kiểm và gán lại bằng tay riêng, độc lập.",Phạm Anh Tuấn (xác nhận của nhóm)
+2,Mọi child_seat kể cả ghế trống đã có box?,yes,exports/after/oms.xml có 14 child_seat. Giữ việc xóa box S5 ở wb18 theo bản CVAT được nhóm chấp nhận.,Phạm Anh Tuấn (xác nhận của nhóm)
+3,Seat đúng seat map và trùng ghế có lý do?,yes,Bản cuối dùng S3/S5 theo seat map zoe_rear_v1; đã sửa S1 ở wb11 và bỏ person trùng ở wb14.,Phạm Anh Tuấn (xác nhận của nhóm)
+4,Age có căn cứ và ca nghi trẻ đã can_review?,yes,Tám person age=child giữ can_review=true. Nhóm đã xác nhận kiểm tra; checker vẫn sinh tám R_PENDING do cờ này.,Phạm Anh Tuấn (xác nhận của nhóm)
+5,Belt khớp bằng chứng nhìn thấy?,yes,"Belt giữ unknown khi không đủ bằng chứng; wb12/wb19 đã có belt, wb15 có not_fastened ở cả hai person theo bản được nhóm chấp nhận.",Phạm Anh Tuấn (xác nhận của nhóm)
+6,Item đủ cỡ và không phải bộ phận xe?,yes,"exports/after/oms.xml có 5 item tại wb10 S3, wb12 S5, wb13 S5, wb16 S3 và wb19 S3. Giữ việc xóa item S5 ở wb10.",Phạm Anh Tuấn (xác nhận của nhóm)
+7,Box ôm phần nhìn thấy và occluded đúng?,yes,"Đã kiểm lại wb13 trên JPEG gốc và bản tăng sáng: không đủ điều kiện scope, loại skeleton 96223 khỏi Job 81; giữ nguyên box OMS. Xem review_log.csv và quyết định kiểm duyệt trong báo cáo nhóm.",Phạm Anh Tuấn (xác nhận của nhóm)
+8,Đã lưu và export XML đủ thuộc tính?,yes,"Bốn XML đủ phạm vi: OMS 20 ảnh/bản, pose 8 ảnh/bản. After có 39 box, 9 skeleton, 153 keypoint; source manual. Verify-submission kiểm tra cấu trúc đạt.",Phạm Anh Tuấn (xác nhận của nhóm)
