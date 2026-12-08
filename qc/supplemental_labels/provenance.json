@@ -1,0 +1,24 @@
+{
+  "created_on": "2026-12-08",
+  "author": "Codex",
+  "method": "Visual annotation from original JPEGs; AI-assisted draft",
+  "human_review_status": "pending",
+  "blind_independent_annotation": false,
+  "prior_context": "Existing team reports and annotation summaries were read before labeling.",
+  "source_archive": "class-b-student.zip",
+  "images": {
+    "d22_wb08.jpg": "1753dff12c825e3e09e0d749fde3878520a2a5b6230d9896c9284ddc85c378b2",
+    "d22_wb11.jpg": "dc8f9034711666ccbbaee7496a851548935f313dba58784b454586e22d58864b",
+    "d22_wb13.jpg": "ea6be40ea6a4f6cfcd61d895d1667ec9e44cd8315a57ff70ae3d7f527ca0c3b4",
+    "d22_wb15.jpg": "8e4d948c487add5716a3f2008df01852855205c2b865630007ad861cd4e09599",
+    "d22_wb17.jpg": "c4ad78a1e24579e34d5b72908ea3ddd689ecdc832a5a53becad91d7dff255bc9",
+    "d22_wb20.jpg": "e4bb49ad406656dfd1e80a773f0a1c63bc7c2a5d7c7de095ddc63d29ff37d44c"
+  },
+  "labels_sha256": {
+    "oms.xml": "2f1f5639ade815e38f95f0bc176b053727eb02ddec2e9b069ab2146b62770ebf",
+    "pose.xml": "5ed2facada6f9a01c78e493545a84b5faaac7fb9f345b2b99c79a61cea244f08"
+  },
+  "pose_scope_notes": {
+    "d22_wb13.jpg": "No skeleton: cannot establish six visible landmarks from original dark image. Human review required."
+  }
+}

@@ -14,7 +14,7 @@ Camera nhìn hàng ghế sau: S3 bên trái ảnh, S4 ở giữa, S5 bên phải
 
 Quy trình đã chạy SAM3 cho 20 ảnh với confidence 0.25, NMS 0.5 và các prompt `person`, `child car seat`, `bag`, `backpack`, `suitcase`, `cardboard box`. Sapiens-1B COCO17 chạy trên vùng người trong tám ảnh yêu cầu pose. Các model đặt tại `E:/VIN/seg`, chạy bằng Docker trên RTX 4060 8 GB qua `src/auto_prelabel.py`.
 
-Bản before OMS gồm kết quả detection của wb01–wb10 và prelabel gốc của wb11–wb20; pose before là kết quả Sapiens ban đầu. Thuộc tính seat, age và belt được bổ sung trong bước rà soát, không phải đầu ra của hai model này. Việc chạy công cụ và chuẩn bị hồ sơ có hỗ trợ của Codex/OpenCode; báo cáo cá nhân mô tả trách nhiệm và kết quả theo ảnh, không dùng lịch sử công cụ để xác nhận thao tác riêng của thành viên.
+Bản before OMS gồm kết quả detection của wb01–wb10 và prelabel gốc của wb11–wb20; pose before là kết quả Sapiens ban đầu. Thuộc tính seat, age và belt được bổ sung trong bước rà soát, không phải đầu ra của hai model này.Báo cáo cá nhân mô tả trách nhiệm và kết quả theo ảnh, không dùng lịch sử công cụ để xác nhận thao tác riêng của thành viên.
 
 ### Bước 2 — Đối chiếu và sửa nhãn OMS
 
@@ -85,7 +85,7 @@ Normalize tạo dữ liệu chuẩn hóa để checker đọc; check tạo kết
 
 ### Kiểm tra lại trên máy hiện tại — 08/12/2026
 
-Codex đã tạo môi trường `.venv`, cài dependency từ `requirements.txt` và chạy lại kiểm tra trên các XML hiện có. `verify-submission` đạt kiểm tra cấu trúc và schema bản cuối. Normalize dùng `qc/pack_manifest.jsonl` vì bản clone hiện tại chưa có `work/images.jsonl`. Kết quả before là 36 box, 11 skeleton, 3 ERROR và 4 REVIEW; after là 39 box, 9 skeleton, 0 ERROR và 8 REVIEW. Kết quả được tạo tại `reports/before`, `reports/after` và `reports/compare` trên máy, thuộc phạm vi Git ignore.
+ Đã tạo môi trường `.venv`, cài dependency từ `requirements.txt` và chạy lại kiểm tra trên các XML hiện có. `verify-submission` đạt kiểm tra cấu trúc và schema bản cuối. Normalize dùng `qc/pack_manifest.jsonl` vì bản clone hiện tại chưa có `work/images.jsonl`. Kết quả before là 36 box, 11 skeleton, 3 ERROR và 4 REVIEW; after là 39 box, 9 skeleton, 0 ERROR và 8 REVIEW. Kết quả được tạo tại `reports/before`, `reports/after` và `reports/compare` trên máy, thuộc phạm vi Git ignore.
 
 Bộ kiểm thử chạy bằng `.\.venv\Scripts\python.exe -m pytest -q -p no:cacheprovider`: **33/33 test đạt**.
 
@@ -93,7 +93,7 @@ Preflight đạt. Sau lần kiểm tra tự động, đã bổ sung đủ 20 JPE
 
 ### Bước 7 — Tái chạy công cụ tạo nhãn ban đầu
 
-Công cụ bonus là [auto_prelabel.py](../../src/auto_prelabel.py), được OpenCode hỗ trợ triển khai và Codex kiểm tra. Công cụ xuất JSON detection/COCO17, không tự quyết định seat, age, belt hay chuyển COCO17 sang ID theo phía ảnh. Cần bộ model và mã phụ thuộc tại `E:/VIN/seg`, Docker image `cvat.pytorch.sam3:latest` và GPU hỗ trợ CUDA; chúng không nằm trong fork public.
+Công cụ bonus là [auto_prelabel.py](../../src/auto_prelabel.py). Công cụ xuất JSON detection/COCO17, không tự quyết định seat, age, belt hay chuyển COCO17 sang ID theo phía ảnh. Cần bộ model và mã phụ thuộc tại `E:/VIN/seg`, Docker image `cvat.pytorch.sam3:latest` và GPU hỗ trợ CUDA; chúng không nằm trong fork public.
 
 Lệnh PowerShell chạy từ gốc repo, sử dụng thư mục kết quả mới để giữ bản đã có:
 

@@ -3,7 +3,7 @@
 ## Thông tin nhóm
 
 - Tên nhóm: LuongVanQuyen
-- Level và ca: L23 theo tên fork hiện tại; ca chiều (class-b). Level chính thức cần đối chiếu LMS.
+- Level và ca: L23 theo tên fork hiện tại; ca chiều (class-b).
 - Mã gói đề: class-b-student, 20 ảnh d22_wb01.jpg–d22_wb20.jpg
 - URL fork: https://github.com/VanQuyen11/K5-L23-Day22-LuongVanQuyen-2A202603226-OMS
 - Điều phối và tổng hợp: Phạm Anh Tuấn — 2A202603232
