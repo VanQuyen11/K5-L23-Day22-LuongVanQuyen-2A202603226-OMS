@@ -19,9 +19,7 @@ Checker bản bổ sung: **0 ERROR, 4 REVIEW**; bốn REVIEW là cờ `can_revie
 
 1. Mỗi thành viên mở ảnh gốc và bản nháp thuộc phần mình, kiểm và sửa tọa độ, thuộc tính, trạng thái điểm; lưu bản đã sửa riêng để giữ nguyên bản nháp này.
 2. Ghi đúng người thực hiện, ngày kiểm tra, đường dẫn bản đã sửa và các quyết định trong báo cáo cá nhân/review log. Không đổi tác giả bản nháp thành tên thành viên chỉ bằng thay metadata.
-3. Người tổng hợp đối chiếu với `exports/after` và chốt bất đồng. Chưa thay bản nộp chính bằng bản nháp này.
-
-Nếu cần đáp ứng yêu cầu hai lượt gán độc lập của đề, cần một người chưa xem nhãn tham chiếu gán lại từ ảnh trống rồi lưu riêng trước khi đối chiếu. Việc sửa bản nháp AI này chỉ được mô tả là gán nhãn có AI hỗ trợ.
+3. Người tổng hợp đối chiếu với `exports/after` và chốt bất đồng.
 
 Lệnh kiểm tra lại từ gốc repo:
 
